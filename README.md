@@ -1,5 +1,8 @@
 # AssetPicker Symfony Bundle
 
+> [!IMPORTANT]
+> This project is no longer maintained. Existing releases remain available, but no further updates or security fixes are planned.
+
 This Symfony bundle integrates [AssetPicker](https://github.com/netresearch/assetpicker) into Symfony applications: it serves the AssetPicker proxy as a route and renders the picker configuration from your Symfony configuration with a Twig function.
 
 Requirements: PHP 8.4 or later, Symfony 8, `netresearch/assetpicker` 2.x.
